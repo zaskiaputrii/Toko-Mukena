@@ -1,14 +1,14 @@
 <?php
 
-namespace App\Filament\Resources\AkunResource\Pages;
+namespace App\Filament\Resources\UserResource\Pages;
 
-use App\Filament\Resources\AkunResource;
+use App\Filament\Resources\UserResource;
 use Filament\Actions;
 use Filament\Resources\Pages\ListRecords;
 
-class ListAkuns extends ListRecords
+class ListUsers extends ListRecords
 {
-    protected static string $resource = AkunResource::class;
+    protected static string $resource = UserResource::class;
 
     protected function getHeaderActions(): array
     {

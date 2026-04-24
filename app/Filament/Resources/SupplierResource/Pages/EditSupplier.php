@@ -1,14 +1,14 @@
 <?php
 
-namespace App\Filament\Resources\AkunResource\Pages;
+namespace App\Filament\Resources\SupplierResource\Pages;
 
-use App\Filament\Resources\AkunResource;
+use App\Filament\Resources\SupplierResource;
 use Filament\Actions;
 use Filament\Resources\Pages\EditRecord;
 
-class EditAkun extends EditRecord
+class EditSupplier extends EditRecord
 {
-    protected static string $resource = AkunResource::class;
+    protected static string $resource = SupplierResource::class;
 
     protected function getHeaderActions(): array
     {

@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    @include('layouts/header')
+    @include('layouts.header')
 </head>
 <body>
-    Selamat Datang {{ $nama }} <hr>
 
-    <!-- Masukkan body dari layouts\body.blade.php -->
-     @include('layouts.body')
-     
+    Selamat Datang {{ $nama ?? 'Guest' }} 
     <hr>
 
-    <!-- Masukkan footer -->
-     @include('layouts.footer')
+    @yield('konten')
+
+    <hr>
+
+    @include('layouts.footer')
+
 </body>
 </html>
